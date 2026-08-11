@@ -1,0 +1,164 @@
+{
+  "protocol": {
+    "name": "Combo 通信协议",
+    "version": "v1.0",
+    "docSource": "Combo模组通信协议（D1 D1/D0 D0 帧）",
+    "effectiveDate": "2024-08-05"
+  },
+  "commands": [
+    {
+      "cmdCode": "network-config",
+      "featureName": "配网-开始配网",
+      "feature": "network",
+      "action": "config",
+      "cmdField": "01",
+      "dataHex": "01 01",
+      "expectedFrame": "D1 D1 03 01 01 FE",
+      "frameSpec": { "format": "combo", "head": "D1 D1", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["network"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["config"] }
+      ]
+    },
+    {
+      "cmdCode": "network-status-query",
+      "featureName": "网络状态-查询",
+      "feature": "network",
+      "action": "statusQuery",
+      "cmdField": "02",
+      "dataHex": "02 01",
+      "expectedFrame": "D1 D1 03 02 01 FD",
+      "frameSpec": { "format": "combo", "head": "D1 D1", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["network"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["statusQuery"] }
+      ]
+    },
+    {
+      "cmdCode": "network-notify-ready",
+      "featureName": "网络状态-模组准备接收",
+      "feature": "network",
+      "action": "ready",
+      "cmdField": "03",
+      "dataHex": "03 01",
+      "expectedFrame": "D0 D0 03 03 01 FC",
+      "frameSpec": { "format": "combo", "head": "D0 D0", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["network"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["ready"] }
+      ]
+    },
+    {
+      "cmdCode": "network-status-unconfigured",
+      "featureName": "网络状态-未配网",
+      "feature": "network",
+      "action": "unconfigured",
+      "cmdField": "03",
+      "dataHex": "03 02",
+      "expectedFrame": "D0 D0 03 03 02 FB",
+      "frameSpec": { "format": "combo", "head": "D0 D0", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["network"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["unconfigured"] }
+      ]
+    },
+    {
+      "cmdCode": "network-status-connected",
+      "featureName": "网络状态-已配网已联网（配网成功）",
+      "feature": "network",
+      "action": "connected",
+      "cmdField": "03",
+      "dataHex": "03 05",
+      "expectedFrame": "D0 D0 03 03 05 F8",
+      "frameSpec": { "format": "combo", "head": "D0 D0", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["network"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["connected"] }
+      ]
+    },
+    {
+      "cmdCode": "network-status-config-failed",
+      "featureName": "网络状态-配网失败",
+      "feature": "network",
+      "action": "configFailed",
+      "cmdField": "03",
+      "dataHex": "03 06",
+      "expectedFrame": "D0 D0 03 03 06 F7",
+      "frameSpec": { "format": "combo", "head": "D0 D0", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["network"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["configFailed"] }
+      ]
+    },
+    {
+      "cmdCode": "power-on",
+      "featureName": "电源-开机",
+      "feature": "power",
+      "action": "on",
+      "cmdField": "12",
+      "dataHex": "12 05 01 01 00 01",
+      "expectedFrame": "D1 D1 07 12 05 01 01 00 01 E6",
+      "frameSpec": { "format": "combo", "head": "D1 D1", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["power"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["on", "off"] }
+      ]
+    },
+    {
+      "cmdCode": "power-off",
+      "featureName": "电源-关机",
+      "feature": "power",
+      "action": "off",
+      "cmdField": "12",
+      "dataHex": "12 05 01 01 00 00",
+      "expectedFrame": "D1 D1 07 12 05 01 01 00 00 E7",
+      "frameSpec": { "format": "combo", "head": "D1 D1", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["power"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["on", "off"] }
+      ]
+    },
+    {
+      "cmdCode": "lamp-on",
+      "featureName": "炉灯-开启",
+      "feature": "lamp",
+      "action": "on",
+      "cmdField": "12",
+      "dataHex": "12 05 02 02 00 01",
+      "expectedFrame": "D1 D1 07 12 05 02 02 00 01 E4",
+      "frameSpec": { "format": "combo", "head": "D1 D1", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["lamp"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["on", "off"] }
+      ]
+    },
+    {
+      "cmdCode": "lamp-off",
+      "featureName": "炉灯-关闭",
+      "feature": "lamp",
+      "action": "off",
+      "cmdField": "12",
+      "dataHex": "12 05 02 02 00 00",
+      "expectedFrame": "D1 D1 07 12 05 02 02 00 00 E5",
+      "frameSpec": { "format": "combo", "head": "D1 D1", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["lamp"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["on", "off"] }
+      ]
+    },
+    {
+      "cmdCode": "fan-second-gear",
+      "featureName": "风机-二档",
+      "feature": "fan",
+      "action": "secondGear",
+      "cmdField": "12",
+      "dataHex": "12 05 02 01 00 02",
+      "expectedFrame": "D1 D1 07 12 05 02 01 00 02 E4",
+      "frameSpec": { "format": "combo", "head": "D1 D1", "checksum": "LRC" },
+      "fields": [
+        { "name": "feature", "type": "string", "required": true, "enum": ["fan"] },
+        { "name": "action", "type": "string", "required": true, "enum": ["off", "firstGear", "secondGear", "thirdGear"] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2130 @@
+{
+    "source":  "离在线语音语料需求20260702.xlsx",
+    "meta":  {
+                 "wakeHoldSeconds":  "离在线15秒；纯离线25秒",
+                 "defaultVolume":  "0.8",
+                 "volumeLevels":  "纯离线：最小40，4个档位，每档20；离在线：10档"
+             },
+    "items":  [
+                  {
+                      "seq":  1,
+                      "intent":  "选择沙发位",
+                      "function":  "选择沙发位",
+                      "action":  "一号位",
+                      "phrase":  "控制一号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  "退出沙发位控制条件：1.主动喊 “退出” 指令2.最后一次控制后一分钟后，退出选择的沙发位；"
+                  },
+                  {
+                      "seq":  1,
+                      "intent":  "选择沙发位",
+                      "function":  "选择沙发位",
+                      "action":  "一号位",
+                      "phrase":  "一号位控制",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  "退出沙发位控制条件：1.主动喊 “退出” 指令2.最后一次控制后一分钟后，退出选择的沙发位；"
+                  },
+                  {
+                      "seq":  1,
+                      "intent":  "选择沙发位",
+                      "function":  "选择沙发位",
+                      "action":  "一号位",
+                      "phrase":  "选择一号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  "退出沙发位控制条件：1.主动喊 “退出” 指令2.最后一次控制后一分钟后，退出选择的沙发位；"
+                  },
+                  {
+                      "seq":  1,
+                      "intent":  "选择沙发位",
+                      "function":  "选择沙发位",
+                      "action":  "一号位",
+                      "phrase":  "一号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  "退出沙发位控制条件：1.主动喊 “退出” 指令2.最后一次控制后一分钟后，退出选择的沙发位；"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "二号位",
+                      "phrase":  "控制二号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "二号位",
+                      "phrase":  "二号位控制",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "二号位",
+                      "phrase":  "选择二号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "二号位",
+                      "phrase":  "二号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  3,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "三号位",
+                      "phrase":  "控制三号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  3,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "三号位",
+                      "phrase":  "三号位控制",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  3,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "三号位",
+                      "phrase":  "选择三号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  3,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "三号位",
+                      "phrase":  "三号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "四号位",
+                      "phrase":  "控制四号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "四号位",
+                      "phrase":  "四号位控制",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "四号位",
+                      "phrase":  "选择四号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "四号位",
+                      "phrase":  "四号位",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "左沙发",
+                      "phrase":  "控制左沙发",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "左沙发",
+                      "phrase":  "左沙发控制",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "左沙发",
+                      "phrase":  "选择左沙发",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "左沙发",
+                      "phrase":  "左沙发",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "右沙发",
+                      "phrase":  "控制右沙发",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "右沙发",
+                      "phrase":  "右沙发控制",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "右沙发",
+                      "phrase":  "选择右沙发",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "右沙发",
+                      "phrase":  "右沙发",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "全部位置",
+                      "phrase":  "全部沙发/所有沙发/全部位置/所有位置",
+                      "seat":  "",
+                      "reply":  "好的，请说控制指令",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "退出沙发位",
+                      "action":  "退出",
+                      "phrase":  "退出",
+                      "seat":  "",
+                      "reply":  "主人，我先退下了",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "退出沙发位",
+                      "action":  "退出",
+                      "phrase":  "退出控制",
+                      "seat":  "",
+                      "reply":  "主人，我先退下了",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  1,
+                      "intent":  "开合功能控制",
+                      "function":  "沙发位控制",
+                      "action":  "打开",
+                      "phrase":  "打开/展开 一号位/二号位/三号位/四号位/左沙发/右沙发",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  "该指令控制该座位同时，进入该功能位的二级控制"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭/收起/收回 一号位/二号位/三号位/四号位/左沙发/右沙发",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "打开沙发",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "展开沙发",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "沙发打开",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "沙发展开",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "打开座位",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "展开座位",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "座位打开",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  2,
+                      "intent":  "",
+                      "function":  "座位控制",
+                      "action":  "打开",
+                      "phrase":  "座位展开",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭沙发",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "收起沙发",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "收回沙发",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "沙发关闭",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "沙发收起",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "沙发收回",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭座位",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "收起座位",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "收回座位",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "座位关闭",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "座位收起",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "座位收回",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开全部沙发",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开所有沙发",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "展开所有沙发",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "展开全部沙发",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开全部座位",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开所有座位",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "展开所有座位",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "展开全部座位",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部沙发",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有沙发",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收起所有沙发",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收起全部沙发",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收回所有沙发",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收回全部沙发关闭全部座位",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有座位",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收起所有座位",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收起全部座位",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收回所有座位",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收回全部座位",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "暂停沙发",
+                      "seat":  "/",
+                      "reply":  "已为您暂停（沙发正在运行的动作全部暂停）",
+                      "remark":  "无论是否选择座位，都暂停所有位置，所有功能；"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "沙发暂停",
+                      "seat":  "/",
+                      "reply":  "已为您暂停（沙发正在运行的动作全部暂停）",
+                      "remark":  "无论是否选择座位，都暂停所有位置，所有功能；"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "暂停",
+                      "seat":  "/",
+                      "reply":  "已为您暂停（沙发正在运行的动作全部暂停）",
+                      "remark":  "无论是否选择座位，都暂停所有位置，所有功能；"
+                  },
+                  {
+                      "seq":  3,
+                      "intent":  "",
+                      "function":  "腰托控制",
+                      "action":  "打开",
+                      "phrase":  "打开腰托",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  3,
+                      "intent":  "",
+                      "function":  "腰托控制",
+                      "action":  "打开",
+                      "phrase":  "打开腰靠",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  3,
+                      "intent":  "",
+                      "function":  "腰托控制",
+                      "action":  "打开",
+                      "phrase":  "打开顶腰",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭腰托",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭腰靠",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭顶腰",
+                      "seat":  "支持",
+                      "reply":  "会主动询问打开的沙发位置",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "一档顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "顶腰一档",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "二档顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "顶腰二档",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "顶腰两档",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "两档顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "三档顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "档位选择",
+                      "phrase":  "顶腰三档",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开所有腰托",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开全部腰托",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开全部腰靠",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开所有腰靠",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开全部顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开所有顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部腰托",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有腰托",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部腰靠",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有腰靠",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "暂停腰托",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停腰托功能）",
+                      "remark":  "未选择座位时，暂停所有腰托"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "腰托暂停",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停腰托功能）",
+                      "remark":  "未选择座位时，暂停所有腰托"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "暂停腰靠",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停腰托功能）",
+                      "remark":  "未选择座位时，暂停所有腰托"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "腰靠暂停",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停腰托功能）",
+                      "remark":  "未选择座位时，暂停所有腰托"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "暂停顶腰",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停腰托功能）",
+                      "remark":  "未选择座位时，暂停所有腰托"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "顶腰暂停",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停腰托功能）",
+                      "remark":  "未选择座位时，暂停所有腰托"
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "头枕控制",
+                      "action":  "打开",
+                      "phrase":  "打开头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "头枕控制",
+                      "action":  "打开",
+                      "phrase":  "展开头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "头枕控制",
+                      "action":  "打开",
+                      "phrase":  "打开头靠",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  4,
+                      "intent":  "",
+                      "function":  "头枕控制",
+                      "action":  "打开",
+                      "phrase":  "展开头靠",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "收回",
+                      "phrase":  "关闭头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "收回",
+                      "phrase":  "收起头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "收回",
+                      "phrase":  "关闭头靠",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "收回",
+                      "phrase":  "收起头靠",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "收回",
+                      "phrase":  "收回头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "收回",
+                      "phrase":  "收回头靠",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开全部头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "打开所有头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "展开全部头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开全部",
+                      "phrase":  "展开所有头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收起全部头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收起所有头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收回全部头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "收回所有头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "暂停头枕",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停头枕功能）",
+                      "remark":  "未选择座位时，暂停所有头枕"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "暂停",
+                      "phrase":  "头枕暂停",
+                      "seat":  "支持",
+                      "reply":  "已为您暂停（仅暂停头枕功能）",
+                      "remark":  "未选择座位时，暂停所有头枕"
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "按摩控制",
+                      "action":  "打开",
+                      "phrase":  "打开按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "按摩控制",
+                      "action":  "打开",
+                      "phrase":  "开启按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "按摩控制",
+                      "action":  "打开",
+                      "phrase":  "启动按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "按摩控制",
+                      "action":  "打开",
+                      "phrase":  "开始按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  5,
+                      "intent":  "",
+                      "function":  "按摩控制",
+                      "action":  "打开",
+                      "phrase":  "我要按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开背部",
+                      "phrase":  "肩背按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开背部",
+                      "phrase":  "打开肩背按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开背部",
+                      "phrase":  "开启背部按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开背部",
+                      "phrase":  "背部放松",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开背部",
+                      "phrase":  "上背按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开背部",
+                      "phrase":  "按按背",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开腰部",
+                      "phrase":  "腰部按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开腰部",
+                      "phrase":  "打开腰部按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开腰部",
+                      "phrase":  "开启腰部按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开腰部",
+                      "phrase":  "按按腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "打开腰部",
+                      "phrase":  "按腰部",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "舒肩美背",
+                      "phrase":  "舒肩美背",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "舒肩美背",
+                      "phrase":  "打开舒肩美背",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "舒肩美背",
+                      "phrase":  "开启舒肩美背",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "舒压解乏",
+                      "phrase":  "舒压解乏",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "舒压解乏",
+                      "phrase":  "打开舒压解乏",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "舒压解乏",
+                      "phrase":  "开启舒压解乏",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "松脊撑腰",
+                      "phrase":  "松脊撑腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "松脊撑腰",
+                      "phrase":  "打开松脊撑腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "松脊撑腰",
+                      "phrase":  "开启松脊撑腰",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "轻柔呵护",
+                      "phrase":  "轻柔呵护",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "轻柔呵护",
+                      "phrase":  "打开轻柔呵护",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "轻柔呵护",
+                      "phrase":  "开启轻柔呵护",
+                      "seat":  "支持",
+                      "reply":  "已为您设置",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "按摩关闭",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "停止按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "结束按摩",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "我不按了",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "加热控制",
+                      "action":  "打开",
+                      "phrase":  "打开加热",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "加热控制",
+                      "action":  "打开",
+                      "phrase":  "开启加热",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "加热控制",
+                      "action":  "打开",
+                      "phrase":  "加热一档",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "加热控制",
+                      "action":  "打开",
+                      "phrase":  "加热两档",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "加热控制",
+                      "action":  "打开",
+                      "phrase":  "加热二档",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  6,
+                      "intent":  "",
+                      "function":  "加热控制",
+                      "action":  "打开",
+                      "phrase":  "加热三档",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部加热",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有加热",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭加热",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "加热关闭",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  7,
+                      "intent":  "",
+                      "function":  "通风控制",
+                      "action":  "打开",
+                      "phrase":  "打开通风",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  7,
+                      "intent":  "",
+                      "function":  "通风控制",
+                      "action":  "打开",
+                      "phrase":  "开启通风",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  7,
+                      "intent":  "",
+                      "function":  "通风控制",
+                      "action":  "打开",
+                      "phrase":  "通风一档",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  7,
+                      "intent":  "",
+                      "function":  "通风控制",
+                      "action":  "打开",
+                      "phrase":  "通风两档",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  7,
+                      "intent":  "",
+                      "function":  "通风控制",
+                      "action":  "打开",
+                      "phrase":  "通风三档",
+                      "seat":  "支持",
+                      "reply":  "已为您打开",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭全部通风",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭全部",
+                      "phrase":  "关闭所有通风",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭通风",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "通风关闭",
+                      "seat":  "支持",
+                      "reply":  "已为您关闭",
+                      "remark":  "1.若没有选择位置且只有一个沙发位打开情况，直接关闭该座位2.若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  8,
+                      "intent":  "模式控制",
+                      "function":  "沙发模式控制",
+                      "action":  "睡眠模式",
+                      "phrase":  "睡眠模式",
+                      "seat":  "支持",
+                      "reply":  "已为您调整模式",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  8,
+                      "intent":  "模式控制",
+                      "function":  "沙发模式控制",
+                      "action":  "睡眠模式",
+                      "phrase":  "睡觉模式",
+                      "seat":  "支持",
+                      "reply":  "已为您调整模式",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  8,
+                      "intent":  "模式控制",
+                      "function":  "沙发模式控制",
+                      "action":  "睡眠模式",
+                      "phrase":  "休息模式",
+                      "seat":  "支持",
+                      "reply":  "已为您调整模式",
+                      "remark":  "若没选择位置会先主动询问座位：“ 您要控制哪个位置？”"
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "工作模式",
+                      "phrase":  "看书模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "工作模式",
+                      "phrase":  "工作模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "工作模式",
+                      "phrase":  "阅读模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "休闲模式",
+                      "phrase":  "休闲模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "休闲模式",
+                      "phrase":  "游戏模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "休闲模式",
+                      "phrase":  "娱乐模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "观影模式",
+                      "phrase":  "追剧模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "观影模式",
+                      "phrase":  "观影模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "零重力模式",
+                      "phrase":  "零重力模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "保存位置",
+                      "phrase":  "保存位置",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "记忆模式",
+                      "phrase":  "记忆模式",
+                      "seat":  "支持",
+                      "reply":  "",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  9,
+                      "intent":  "设置功能",
+                      "function":  "童锁功能",
+                      "action":  "打开",
+                      "phrase":  "打开童锁",
+                      "seat":  "/",
+                      "reply":  "童锁已打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭童锁",
+                      "seat":  "/",
+                      "reply":  "童锁已关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  10,
+                      "intent":  "",
+                      "function":  "白噪音",
+                      "action":  "打开",
+                      "phrase":  "打开白噪音",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  10,
+                      "intent":  "",
+                      "function":  "白噪音",
+                      "action":  "打开",
+                      "phrase":  "开启白噪音",
+                      "seat":  "/",
+                      "reply":  "已为您打开",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "关闭白噪音",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "关闭",
+                      "phrase":  "停止白噪音",
+                      "seat":  "/",
+                      "reply":  "已为您关闭",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  11,
+                      "intent":  "",
+                      "function":  "音量控制",
+                      "action":  "调大音量",
+                      "phrase":  "音量调大",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  11,
+                      "intent":  "",
+                      "function":  "音量控制",
+                      "action":  "调大音量",
+                      "phrase":  "调大音量",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  11,
+                      "intent":  "",
+                      "function":  "音量控制",
+                      "action":  "调大音量",
+                      "phrase":  "音量调高",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "最大音量",
+                      "phrase":  "最大音量",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "最大音量",
+                      "phrase":  "音量调到最大",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "调小音量",
+                      "phrase":  "音量调小",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "调小音量",
+                      "phrase":  "调小音量",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "调小音量",
+                      "phrase":  "音量调低",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "最小音量",
+                      "phrase":  "最小音量",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  null,
+                      "intent":  "",
+                      "function":  "",
+                      "action":  "最小音量",
+                      "phrase":  "音量调到最小",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  12,
+                      "intent":  "",
+                      "function":  "关闭语音",
+                      "action":  "关闭语音",
+                      "phrase":  "关闭语音",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  13,
+                      "intent":  "",
+                      "function":  "打开蓝牙",
+                      "action":  "打开蓝牙",
+                      "phrase":  "打开蓝牙",
+                      "seat":  "/",
+                      "reply":  "已为您设置",
+                      "remark":  ""
+                  },
+                  {
+                      "seq":  14,
+                      "intent":  "播报音",
+                      "function":  "童锁功能",
+                      "action":  "童锁状态",
+                      "phrase":  "/",
+                      "seat":  "/",
+                      "reply":  "当前为童锁状态",
+                      "remark":  ""
+                  }
+              ]
+}

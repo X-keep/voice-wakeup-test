@@ -1,0 +1,29 @@
+{
+  "name": "voice-wakeup-test",
+  "version": "0.4.0",
+  "private": true,
+  "description": "AI 语音唤醒测试系统（MySQL 版）- M1/M6：数据库、协议导入、比对引擎、用例/上报服务、统计、H5 上传、CSV 导出",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/",
+    "import-protocol": "node scripts/import-protocol.js",
+    "init-db": "node scripts/init-db.js",
+    "seed": "node scripts/seed-demo.js"
+  },
+  "dependencies": {
+    "ajv": "^8.17.1",
+    "csv-stringify": "^6.5.2",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.23.2",
+    "node-cron": "^3.0.3",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0"
+  }
+}

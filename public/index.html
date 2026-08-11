@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI 语音唤醒测试系统</title>
+  <link rel="stylesheet" href="/styles.css?v=20260811">
+</head>
+<body>
+  <header id="app-header" class="hidden">
+    <div class="brand">AI 语音唤醒测试系统</div>
+    <nav>
+      <a href="#/dashboard">统计</a>
+      <a href="#/cases">用例</a>
+      <a href="#/corpus">语料</a>
+      <a href="#/test">测试</a>
+      <a href="#/records">记录</a>
+      <a href="#/report">报告</a>
+      <a href="#/uploads">上传</a>
+      <a href="#/config">配置</a>
+    </nav>
+    <div class="user">
+      <span id="login-user"></span>
+      <button id="logout-btn" class="btn btn-ghost" type="button">退出</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 登录 -->
+    <section id="view-login" class="view hidden">
+      <div class="login-card">
+        <h1>AI 语音唤醒测试系统</h1>
+        <p class="muted">管理端登录</p>
+        <p class="muted">默认账号：123456　密码：123456</p>
+        <form id="login-form">
+          <label>用户名
+            <input id="login-username" name="username" autocomplete="username" required>
+          </label>
+          <label>密码
+            <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+          </label>
+          <div id="login-error" class="error hidden"></div>
+          <button class="btn btn-primary" type="submit">登 录</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 统计 -->
+    <section id="view-dashboard" class="view hidden">
+      <div class="page-head">
+        <h2>统计</h2>
+        <div class="toolbar">
+          <label>开始 <input id="stats-start" type="date"></label>
+          <label>结束 <input id="stats-end" type="date"></label>
+          <button id="stats-refresh" class="btn" type="button">刷新</button>
+        </div>
+      </div>
+      <div class="card">
+        <h3>按协议</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>协议</th><th>版本</th><th>测试次数</th><th>唤醒成功率</th><th>平均耗时(ms)</th><th>比对通过率</th></tr></thead>
+            <tbody id="stats-protocol-body"><tr><td colspan="6" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="card">
+        <h3>按音色</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>音色</th><th>测试次数</th><th>唤醒成功率</th><th>平均耗时(ms)</th><th>比对通过率</th></tr></thead>
+            <tbody id="stats-voice-body"><tr><td colspan="5" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 用例 -->
+    <section id="view-cases" class="view hidden">
+      <div class="page-head">
+        <h2>测试用例</h2>
+        <div class="toolbar">
+          <label>状态
+            <select id="cases-status">
+              <option value="">全部</option>
+              <option value="PENDING">待测试</option>
+              <option value="RUNNING">测试中</option>
+              <option value="DONE">已完成</option>
+            </select>
+          </label>
+          <button id="cases-refresh" class="btn" type="button">刷新</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>批量生成用例（协议指令 × 音色）</h3>
+        <div class="gen-grid">
+          <div>
+            <h4>选择指令</h4>
+            <div id="gen-commands" class="option-list muted">加载中…</div>
+          </div>
+          <div>
+            <h4>选择音色</h4>
+            <div id="gen-voices" class="option-list muted">加载中…</div>
+          </div>
+        </div>
+        <div class="form-row">
+          <label>目标次数
+            <input id="gen-target-times" type="number" min="1" max="100" value="5">
+          </label>
+          <button id="gen-submit" class="btn btn-primary" type="button">生成用例</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>用例ID</th><th>协议</th><th>功能</th><th>音色</th><th>进度</th><th>状态</th><th>执行设备</th><th>更新时间</th><th>操作</th></tr></thead>
+            <tbody id="cases-body"><tr><td colspan="9" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 唤醒语料 -->
+    <section id="view-corpus" class="view hidden">
+      <div class="page-head">
+        <h2>唤醒语料</h2>
+        <div class="toolbar">
+          <label>意图
+            <select id="corpus-intent"><option value="">全部</option></select>
+          </label>
+          <label>功能
+            <select id="corpus-function"><option value="">全部</option></select>
+          </label>
+          <label>语料关键词
+            <input id="corpus-q" placeholder="如：打开腰托">
+          </label>
+          <button id="corpus-refresh" class="btn btn-primary" type="button">查询</button>
+          <button id="corpus-import-open" class="btn" type="button">导入语料(JSON)</button>
+        </div>
+      </div>
+      <div id="corpus-cards" class="report-cards"></div>
+      <div class="card hidden" id="corpus-import-box">
+        <h3>导入语料（JSON 格式：{"source":"来源文件", "items":[{intent,function,action,phrase,seat,reply,remark}]}）</h3>
+        <textarea id="corpus-import" class="mono" rows="8" spellcheck="false"></textarea>
+        <div class="form-row">
+          <button id="corpus-import-btn" class="btn btn-primary" type="button">导入</button>
+          <span class="muted">xlsx 转 JSON 的示例文件已生成：scripts/corpus-import.json</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>意图</th><th>功能</th><th>动作</th><th>离线语料</th><th>支持座位</th><th>回复音</th><th>备注</th><th>操作</th></tr></thead>
+            <tbody id="corpus-body"><tr><td colspan="9" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 测试执行 -->
+    <section id="view-test" class="view hidden">
+      <div class="page-head">
+        <h2>测试执行</h2>
+        <div class="toolbar">
+          <label>终端设备
+            <select id="test-device">
+              <option value="dev-key-sofa-01">SOFA-01</option>
+              <option value="dev-key-sofa-02">SOFA-02</option>
+            </select>
+          </label>
+          <button id="test-claim" class="btn btn-primary" type="button">领取任务</button>
+          <button id="test-reset" class="btn" type="button">清空</button>
+        </div>
+      </div>
+      <div class="row">
+        <div class="card col">
+          <h3>当前任务</h3>
+          <div id="test-task" class="muted">点击「领取任务」获取待测用例；领取后按模版规则生成测试数据。</div>
+          <div id="test-task-hint" class="form-row"></div>
+          <div class="form-row">
+            <label>唤醒结果
+              <select id="test-wake">
+                <option value="SUCCESS">成功</option>
+                <option value="FAIL">失败</option>
+              </select>
+            </label>
+            <label>耗时(ms) <input id="test-time" type="number" min="0" value="800"></label>
+            <label>测试人 <input id="test-tester" value="张三"></label>
+          </div>
+          <div class="form-row">
+            <label>本次语料（可选）
+              <input id="test-phrase" placeholder="实际唤醒/控制语料，如：打开腰托">
+            </label>
+            <label class="inline"><input id="test-auto" type="checkbox" checked> 连续测试（上报后自动领取下一任务）</label>
+          </div>
+          <div class="form-row">
+            <button id="test-gen" class="btn" type="button">按模版生成数据</button>
+            <button id="test-submit" class="btn btn-primary" type="button">上报结果</button>
+          </div>
+        </div>
+        <div class="card col">
+          <h3>下发 JSON（模版生成，可修改）</h3>
+          <textarea id="test-json" class="mono" rows="6" spellcheck="false"></textarea>
+          <h3>设备帧（模版生成，可修改）</h3>
+          <textarea id="test-frame" class="mono" rows="2" spellcheck="false"></textarea>
+          <h3>上报结果</h3>
+          <div id="test-result" class="muted">尚无上报</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>本次会话测试记录</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>时间</th><th>用例ID</th><th>第几次</th><th>语料</th><th>唤醒结果</th><th>耗时(ms)</th><th>比对</th><th>记录ID</th><th>操作</th></tr></thead>
+            <tbody id="test-session-body"><tr><td colspan="9" class="muted">尚无记录，完成上报后自动记录</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 记录 -->
+    <section id="view-records" class="view hidden">
+      <div class="page-head">
+        <h2>测试记录</h2>
+        <div class="toolbar">
+          <button id="rec-export" class="btn" type="button">导出 CSV</button>
+          <label class="auto-refresh"><input id="rec-autorefresh" type="checkbox" checked> 每 5 秒刷新</label>
+        </div>
+      </div>
+      <div class="card">
+        <form id="rec-filter" class="filter-grid">
+          <label>协议
+            <select id="rec-protocol"><option value="">全部</option></select>
+          </label>
+          <label>音色
+            <select id="rec-voice"><option value="">全部</option></select>
+          </label>
+          <label>测试人
+            <input id="rec-tester" placeholder="模糊匹配">
+          </label>
+          <label>唤醒结果
+            <select id="rec-wake">
+              <option value="">全部</option>
+              <option value="SUCCESS">成功</option>
+              <option value="FAIL">失败</option>
+            </select>
+          </label>
+          <label>比对结果
+            <select id="rec-compare">
+              <option value="">全部</option>
+              <option value="PASS">通过</option>
+              <option value="FAIL">不通过</option>
+            </select>
+          </label>
+          <label>开始 <input id="rec-start" type="datetime-local"></label>
+          <label>结束 <input id="rec-end" type="datetime-local"></label>
+          <button class="btn btn-primary" type="submit">查询</button>
+        </form>
+      </div>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>记录ID</th><th>协议</th><th>功能</th><th>音色</th><th>第几次</th><th>唤醒结果</th><th>耗时(ms)</th><th>比对</th><th>设备</th><th>测试人</th><th>时间</th><th>操作</th></tr></thead>
+            <tbody id="records-body"><tr><td colspan="12" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 测试报告 -->
+    <section id="view-report" class="view hidden">
+      <div class="page-head">
+        <h2>测试报告</h2>
+        <div class="toolbar">
+          <label>开始 <input id="report-start" type="date"></label>
+          <label>结束 <input id="report-end" type="date"></label>
+          <button id="report-refresh" class="btn" type="button">刷新</button>
+          <button id="report-csv" class="btn" type="button">导出 CSV 台账</button>
+          <button id="report-download" class="btn btn-primary" type="button">下载测试报告</button>
+        </div>
+      </div>
+      <div id="report-cards" class="report-cards"></div>
+      <div class="row">
+        <div class="card col">
+          <h3>按协议统计</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>协议</th><th>版本</th><th>测试次数</th><th>唤醒成功率</th><th>平均耗时(ms)</th><th>比对通过率</th></tr></thead>
+              <tbody id="report-protocol-body"><tr><td colspan="6" class="muted">加载中…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+        <div class="card col">
+          <h3>按音色统计</h3>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>音色</th><th>测试次数</th><th>唤醒成功率</th><th>平均耗时(ms)</th><th>比对通过率</th></tr></thead>
+              <tbody id="report-voice-body"><tr><td colspan="5" class="muted">加载中…</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>已完成用例汇总（最近 50 个）</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>用例ID</th><th>协议</th><th>功能</th><th>音色</th><th>次数</th><th>成功率</th><th>平均耗时(ms)</th><th>比对通过率</th><th>完成时间</th></tr></thead>
+            <tbody id="report-cases-body"><tr><td colspan="9" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 上传 -->
+    <section id="view-uploads" class="view hidden">
+      <div class="page-head">
+        <h2>H5 上传状态</h2>
+        <div class="toolbar">
+          <label>状态
+            <select id="uploads-status">
+              <option value="">全部</option>
+              <option value="PENDING">等待中</option>
+              <option value="SUCCESS">成功</option>
+              <option value="FAILED">失败</option>
+            </select>
+          </label>
+          <button id="uploads-refresh" class="btn" type="button">刷新</button>
+          <button id="uploads-batch" class="btn btn-primary" type="button">批量重传失败</button>
+        </div>
+      </div>
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>上传ID</th><th>记录ID</th><th>目标</th><th>状态</th><th>重试次数</th><th>下次重试</th><th>上传时间</th><th>设备</th><th>用例ID</th><th>唤醒结果</th><th>比对</th></tr></thead>
+            <tbody id="uploads-body"><tr><td colspan="11" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 配置 -->
+    <section id="view-config" class="view hidden">
+      <div class="page-head"><h2>配置管理</h2></div>
+
+      <div class="card">
+        <h3>音色管理</h3>
+        <form id="voice-add" class="form-row">
+          <input id="voice-name" placeholder="音色名称" required>
+          <input id="voice-engine" placeholder="引擎（默认 LOCAL_TTS）">
+          <input id="voice-params" placeholder='引擎参数 JSON，如 {"voiceId":"female-01"}'>
+          <button class="btn btn-primary" type="submit">新增</button>
+        </form>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>名称</th><th>引擎</th><th>参数</th><th>状态</th><th>操作</th></tr></thead>
+            <tbody id="voices-body"><tr><td colspan="6" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>协议管理</h3>
+        <details class="import-box">
+          <summary>导入协议规则（JSON）</summary>
+          <textarea id="protocol-import" rows="10" spellcheck="false"></textarea>
+          <div class="form-row">
+            <button id="protocol-import-btn" class="btn btn-primary" type="button">导入</button>
+            <span class="muted">格式参考 scripts/sample-rules.json（{ protocol, commands }）</span>
+          </div>
+        </details>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>名称</th><th>版本</th><th>生效日期</th><th>来源文档</th><th>指令数</th></tr></thead>
+            <tbody id="protocols-body"><tr><td colspan="6" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>H5 上传平台</h3>
+        <form id="target-add" class="filter-grid">
+          <label>名称 <input id="target-name" required></label>
+          <label>地址 <input id="target-url" required></label>
+          <label>鉴权配置 JSON（可选，加密存储）<textarea id="target-auth" rows="2"></textarea></label>
+          <label>字段映射 JSON（可选）<textarea id="target-mapping" rows="2"></textarea></label>
+          <label class="inline"><input id="target-enabled" type="checkbox"> 启用</label>
+          <button class="btn btn-primary" type="submit">新增平台</button>
+        </form>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>ID</th><th>名称</th><th>地址</th><th>字段映射</th><th>状态</th></tr></thead>
+            <tbody id="targets-body"><tr><td colspan="5" class="muted">加载中…</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="modal-root"></div>
+  <div id="toast-root"></div>
+  <script src="/app.js?v=20260811"></script>
+</body>
+</html>
